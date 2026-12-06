@@ -59,11 +59,11 @@
           <span class="font-bold" style="color:#2A5259;">C</span>
         </div>
         <div>
-          <div class="font-semibold text-[#162A2E] leading-tight">Censo 2022 ? Argentina y Catamarca</div>
+          <div class="font-semibold text-[#162A2E] leading-tight">Censo 2022 - Argentina y Catamarca</div>
           <div class="text-xs text-[#567477]">Tablero interactivo (datos INDEC)</div>
         </div>
       </div>
-      <div class="text-xs text-[#567477] hidden md:block">Fuente: INDEC ? Censo Nacional de Población, Hogares y Viviendas 2022</div>
+      <div class="text-xs text-[#567477] hidden md:block">Fuente: INDEC - Censo Nacional de Población, Hogares y Viviendas 2022</div>
     </div>
     <nav class="max-w-7xl mx-auto px-4 pb-3 overflow-x-auto">
       <ul class="flex gap-2 md:gap-4 text-sm whitespace-nowrap">
@@ -87,13 +87,13 @@
     <section class="card p-6 md:p-8" style="background: radial-gradient(1200px 400px at 10% -10%, rgba(34,211,238,.12), transparent 60%), radial-gradient(800px 300px at 90% 0%, rgba(52,211,153,.10), transparent 60%), var(--card);">
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
         <div>
-          <p class="pill inline-block px-3 py-1 rounded-full text-xs font-medium mb-3">Datos oficiales ? Censo 2022</p>
+          <p class="pill inline-block px-3 py-1 rounded-full text-xs font-medium mb-3">Datos oficiales - Censo 2022</p>
           <h1 class="text-3xl md:text-4xl font-bold text-[#162A2E]">Análisis del Censo Nacional 2022</h1>
           <p class="mt-2 text-[#29484D] max-w-3xl">Exploración interactiva de los resultados definitivos del Censo Nacional de Población, Hogares y Viviendas 2022 (INDEC), con foco en Argentina y la provincia de Catamarca. Todos los valores provienen del archivo <span class="text-[#2A6A73]">datos_censo_2022.xlsx</span>.</p>
         </div>
         <div class="text-sm text-[#567477]">
-          <div><span class="text-[#162A2E] font-semibold" id="heroPobAr">?</span> hab. en Argentina</div>
-          <div><span class="text-[#B45309] font-semibold" id="heroPobCat">?</span> hab. en Catamarca</div>
+          <div><span class="text-[#162A2E] font-semibold" id="heroPobAr">...</span> hab. en Argentina</div>
+          <div><span class="text-[#B45309] font-semibold" id="heroPobCat">...</span> hab. en Catamarca</div>
         </div>
       </div>
     </section>
@@ -125,7 +125,7 @@
     <section id="s2" class="space-y-5">
       <div><p class="text-[#2A6A73] text-sm font-semibold mb-1">Sección 2</p><h2 class="section-title">Población, superficie y densidad por provincia</h2><p class="section-sub">Años 2010 y 2022. Gráfico de barras, barras horizontales, burbujas y tabla interactiva.</p></div>
       <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
-        <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Población 2022 por provincia</h3><p class="note mb-3">Gráfico de barras (ordenado por población). Catamarca destacada en ?mbar.</p><div class="chart-box tall"><canvas id="chartProvBar"></canvas></div></div>
+        <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Población 2022 por provincia</h3><p class="note mb-3">Gráfico de barras (ordenado por población). Catamarca destacada en mbar.</p><div class="chart-box tall"><canvas id="chartProvBar"></canvas></div></div>
         <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Crecimiento 2010-2022 (%)</h3><p class="note mb-3">Barras horizontales por provincia.</p><div class="chart-box tall"><canvas id="chartProvGrowth"></canvas></div></div>
       </div>
       <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Burbujas: superficie, densidad y población</h3><p class="note mb-3">Eje X = Superficie (km², escala logarítmica) · Eje Y = Densidad 2022 (hab/km², escala logarítmica) · Tamaño = Población 2022.</p><div class="chart-box tall"><canvas id="chartBubble"></canvas></div></div>
@@ -183,7 +183,7 @@
     <section id="s5" class="space-y-5">
       <div><p class="text-[#2A6A73] text-sm font-semibold mb-1">Sección 5</p><h2 class="section-title">Catamarca comparada con el total del país</h2><p class="section-sub">Año 2022. Gráfico de radar comparativo.</p></div>
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Radar comparativo (% hogares / personas)</h3><p class="note mb-3">Comparación de 6 indicadores: Argentina (cian) vs. Catamarca (?mbar).</p><div class="chart-box tall"><canvas id="chartRadar"></canvas></div></div>
+        <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Radar comparativo (% hogares / personas)</h3><p class="note mb-3">Comparación de 6 indicadores: Argentina (cian) vs. Catamarca (mbar).</p><div class="chart-box tall"><canvas id="chartRadar"></canvas></div></div>
         <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Detalle de indicadores</h3><p class="note mb-3">Valores reales usados en el radar.</p><div class="table-wrap"><table id="catPaisTable"><thead><tr><th>Indicador (% hogares, salvo salud)</th><th>Argentina</th><th>Catamarca</th><th>Diferencia (Cat - Arg)</th></tr></thead><tbody></tbody></table></div></div>
       </div>
       <p class="source">Fuente: INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. <a class="text-[#2A6A73] underline hover:text-[#2A6A73]" href="https://censo.gob.ar/index.php/datos_definitivos/" target="_blank" rel="noopener">censo.gob.ar/index.php/datos_definitivos/</a></p>
@@ -218,7 +218,7 @@
     <!-- 8 -->
     <section id="s8" class="space-y-5">
       <div><p class="text-[#2A6A73] text-sm font-semibold mb-1">Sección 8</p><h2 class="section-title">Población de 65 años y más</h2><p class="section-sub">Porcentaje de población de 65 años y más. Censos 1970 a 2022. Dos líneas: Argentina vs. Catamarca.</p></div>
-      <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Evolución comparada (% de la población)</h3><p class="note mb-3">Argentina (cian) y Catamarca (?mbar).</p><div class="chart-box tall"><canvas id="chartMayores"></canvas></div></div>
+      <div class="card p-5"><h3 class="font-semibold text-[#162A2E] mb-1">Evolución comparada (% de la población)</h3><p class="note mb-3">Argentina (cian) y Catamarca (mbar).</p><div class="chart-box tall"><canvas id="chartMayores"></canvas></div></div>
       <p class="source">Fuente: INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. <a class="text-[#2A6A73] underline hover:text-[#2A6A73]" href="https://censo.gob.ar/index.php/datos_definitivos/" target="_blank" rel="noopener">censo.gob.ar/index.php/datos_definitivos/</a></p>
     </section>
     <div class="divider"></div>
@@ -311,7 +311,7 @@ const DATA = {"totales": {"Población total": {"arg": 45892285, "cat": 429562}, 
 
 // ---------- Helpers ----------
 const fmt = (n, dec=0) => {
-  if (n === null || n === undefined || n === '') return '?';
+  if (n === null || n === undefined || n === '') return '-';
   const num = Number(n);
   if (Number.isNaN(num)) return String(n);
   return num.toLocaleString('es-AR', {minimumFractionDigits: dec, maximumFractionDigits: dec});
@@ -381,7 +381,7 @@ animateCounters();
 function makeGauge(canvasId, labelId, argVal, catVal){
   const shown = catVal;
   new Chart(document.getElementById(canvasId), { type:'doughnut', data:{ labels:['Catamarca','Resto hasta 100%'], datasets:[{ data:[shown, Math.max(0,100-shown)], backgroundColor:[COLORS.amberA,'rgba(69,123,132,0.12)'], borderColor:[COLORS.amber,'rgba(69,123,132,0.25)'], borderWidth:1, circumference:180, rotation:270, cutout:'72%'}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{backgroundColor:'#FFFFFF', callbacks:{label:(c)=> c.dataIndex===0?` Catamarca: ${fmt(catVal,1)}%`:` Brecha hasta 100%: ${fmt(100-catVal,1)} pp`}}}} });
-  document.getElementById(labelId).innerHTML = `<span class="text-[#B45309] font-semibold">Catamarca ${fmt(catVal,1)}%</span> ? <span class="text-[#2A6A73]">Argentina ${fmt(argVal,1)}%</span>`;
+  document.getElementById(labelId).innerHTML = `<span class="text-[#B45309] font-semibold">Catamarca ${fmt(catVal,1)}%</span> / <span class="text-[#2A6A73]">Argentina ${fmt(argVal,1)}%</span>`;
 }
 makeGauge('gaugeInternet','gaugeInternetLabel', DATA.totales['Hogares con internet en la vivienda (%)'].arg, DATA.totales['Hogares con internet en la vivienda (%)'].cat);
 makeGauge('gaugeAgua','gaugeAguaLabel', DATA.totales['Hogares con agua de red (%)'].arg, DATA.totales['Hogares con agua de red (%)'].cat);
@@ -513,7 +513,7 @@ DATA.educ.forEach((e,i)=>{ const pct=(e.personas/educValues[0]*100).toFixed(1); 
 // 11. Nivel educativo
 const nivelLabels = DATA.nivel.map(n=>n.nivel);
 new Chart(document.getElementById('chartNivel'), { type:'bar', data:{ labels:nivelLabels, datasets:[ {label:'Incompleto', data:DATA.nivel.map(n=>n.incompleto||0), backgroundColor:'rgba(251,191,36,0.75)', borderColor:'#D97706', borderWidth:1, borderRadius:3}, {label:'Completo', data:DATA.nivel.map(n=>n.completo||0), backgroundColor:'rgba(69,123,132,0.75)', borderColor:'#457B84', borderWidth:1, borderRadius:3}, {label:'Total (sin desagregar)', data:DATA.nivel.map(n=> (n.incompleto==null && n.completo==null)? n.total : 0), backgroundColor:'rgba(69,123,132,0.55)', borderColor:'#7A9497', borderWidth:1, borderRadius:3} ] }, options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{labels:{color:'#163236'}}, tooltip:{backgroundColor:'#FFFFFF', callbacks:{label:(c)=>` ${c.dataset.label}: ${fmt(c.raw)}`}}}, scales:{ x:{stacked:true, ticks:{color:'#335C63', maxRotation:45, minRotation:20, font:{size:10}}, grid:{display:false}}, y:{stacked:true, ticks:{color:'#335C63', callback:(v)=>fmtCompact(v)}, grid:{color:COLORS.grid}} } } });
-document.querySelector('#nivelTable tbody').innerHTML = DATA.nivel.map(n=>`<tr><td class="text-[#162A2E]">${n.nivel}</td><td>${fmt(n.total)}</td><td>${n.incompleto==null?'<span class="text-[#567477]">?</span>':fmt(n.incompleto)}</td><td>${n.completo==null?'<span class="text-[#567477]">?</span>':fmt(n.completo)}</td></tr>`).join('');
+document.querySelector('#nivelTable tbody').innerHTML = DATA.nivel.map(n=>`<tr><td class="text-[#162A2E]">${n.nivel}</td><td>${fmt(n.total)}</td><td>${n.incompleto==null?'<span class="text-[#567477]">-</span>':fmt(n.incompleto)}</td><td>${n.completo==null?'<span class="text-[#567477]">-</span>':fmt(n.completo)}</td></tr>`).join('');
 
 // 12. Pirámide
 const edadesLabels = DATA.edades.map(e=>e.edad);
